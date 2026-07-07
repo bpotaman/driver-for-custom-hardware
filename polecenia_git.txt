@@ -1,0 +1,2 @@
+git config --global http.sslverify false
+git clone https://Potaman_Bartlomiej_Cezary@equ.tele.pw.edu.pl/sykom26L/Potaman_Bartlomiej_Cezary
